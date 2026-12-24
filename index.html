@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KADER | كادر — Beyond The Frame</title>
+<meta name="description" content="مونتاج احترافي وصناعة محتوى بصري يتجاوز حدود الإطار.">
+<link rel="icon" href="assets/images/mark.webp">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loader" aria-hidden="true"><div class="frame"><img src="assets/images/mark.webp" alt=""></div></div>
+<header>
+  <a href="#home" class="brand" dir="ltr"><img src="assets/images/mark.webp" alt="" width="48" height="33">KADER</a>
+  <button id="menu" aria-label="القائمة" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
+  <nav id="nav"><a href="#work">أعمالنا</a><a href="#about">من نحن</a><a href="#services">خدماتنا</a><a href="#contact">تواصل معنا</a></nav>
+</header>
+<main>
+<section id="home" class="hero">
+  <div id="dust" aria-hidden="true"></div>
+  <img class="logo" src="assets/kader-logo.webp" alt="KADER كادر" width="956" height="830">
+  <h1>نحوّل أفكارك إلى مشاهد لا تُنسى</h1>
+  <p>مونتاج احترافي وصناعة محتوى بصري يتجاوز حدود الإطار.</p>
+  <p class="tag" lang="en" dir="ltr">BEYOND THE FRAME</p>
+  <div class="actions"><a class="btn gold" href="#work">شاهد أعمالنا</a><a class="btn" href="#contact">تواصل معنا</a></div>
+</section>
+<section id="work" class="reveal">
+  <h2>أعمالنا</h2>
+  <div id="filters" role="group" aria-label="تصفية الأعمال"></div>
+  <div id="grid"></div>
+</section>
+<section id="about" class="about reveal">
+  <h2>كل إطار له حكاية</h2>
+  <p>في KADER، نؤمن أن المونتاج ليس مجرد تجميع لقطات، بل هو فن صناعة تجربة بصرية متكاملة. نهتم بكل تفصيلة لنحوّل الأفكار إلى محتوى احترافي يترك انطباعًا لا يُنسى.</p>
+</section>
+<section id="services" class="reveal">
+  <h2>خدماتنا</h2>
+  <ul id="serviceList"></ul>
+</section>
+<section id="contact" class="contact reveal">
+  <h2>عندك فكرة؟ خلينا ننفذها.</h2>
+  <p>ابدأ مشروعك القادم مع KADER.</p>
+  <a class="btn gold big wa" target="_blank" rel="noopener">تواصل عبر واتساب</a>
+  <div class="social"><a class="wa" target="_blank" rel="noopener" dir="ltr">+20 120 483 6144</a><a data-social="instagram">Instagram</a><a data-social="facebook">Facebook</a></div>
+</section>
+</main>
+<footer dir="ltr"><strong>KADER</strong><span>BEYOND THE FRAME</span><small>© 2026 KADER. All Rights Reserved.</small></footer>
+<a class="float wa" target="_blank" rel="noopener" aria-label="واتساب">واتساب</a>
+<dialog id="modal" aria-labelledby="mTitle">
+  <button id="close" aria-label="إغلاق">✕</button>
+  <div id="player"></div>
+  <h3 id="mTitle"></h3><p id="mDesc"></p>
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>
