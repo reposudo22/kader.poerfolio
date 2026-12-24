@@ -11,13 +11,13 @@ const SOCIAL = { instagram: "", facebook: "" }; // paste your page links
    video    : MP4 path, or a YouTube / Vimeo link
    type     : "mp4" | "youtube" | "vimeo"                                  */
 const PROJECTS = [
-  { title: "عرض سيارة فاخرة", description: "استعراض التفاصيل الداخلية والخارجية بإيقاع إعلاني وكتابة متزامنة.", category: "Commercial Videos", thumbnail: "assets/images/thumb1.webp", video: "assets/videos/vid1.mp4", type: "mp4" },
-  { title: "ريلز بعناصر متحركة", description: "محتوى قصير يجمع المتحدث مع الجرافيك والعناوين المتحركة.", category: "Social Media Content", thumbnail: "assets/images/thumb2.webp", video: "assets/videos/vid2.mp4", type: "mp4" },
-  { title: "حديث إلى الكاميرا", description: "مونتاج نظيف مع ترجمة متزامنة تُبقي المشاهد متابعًا.", category: "Video Editing", thumbnail: "assets/images/thumb3.webp", video: "assets/videos/vid3.mp4", type: "mp4" },
-  { title: "خلف كل فيديو قصير", description: "لقطات خارجية وكواليس التصوير في حكاية واحدة.", category: "Cinematic Editing", thumbnail: "assets/images/thumb4.webp", video: "assets/videos/vid4.mp4", type: "mp4" },
-  { title: "حكاية طلاب", description: "فيديو دعائي تعليمي بانتقالات سريعة وعناوين عربية بارزة.", category: "Social Media Content", thumbnail: "assets/images/thumb5.webp", video: "assets/videos/vid5.mp4", type: "mp4" },
-  { title: "شخصية البروكلي", description: "شخصية كرتونية ثلاثية الأبعاد تتحدث، مصنوعة بالذكاء الاصطناعي.", category: "AI Generated Videos", thumbnail: "assets/images/thumb6.webp", video: "assets/videos/vid6.mp4", type: "mp4" },
-  { title: "شخصية الطماطم", description: "شخصية معبّرة داخل مطبخ، مصنوعة بالذكاء الاصطناعي.", category: "AI Generated Videos", thumbnail: "assets/images/thumb7.webp", video: "assets/videos/vid7.mp4", type: "mp4" }
+  { title: "عرض سيارة فاخرة", description: "استعراض التفاصيل الداخلية والخارجية بإيقاع إعلاني وكتابة متزامنة.", category: "Commercial Videos", thumbnail: "thumb1.webp", video: "vid1.mp4", type: "mp4" },
+  { title: "ريلز بعناصر متحركة", description: "محتوى قصير يجمع المتحدث مع الجرافيك والعناوين المتحركة.", category: "Social Media Content", thumbnail: "thumb2.webp", video: "vid2.mp4", type: "mp4" },
+  { title: "حديث إلى الكاميرا", description: "مونتاج نظيف مع ترجمة متزامنة تُبقي المشاهد متابعًا.", category: "Video Editing", thumbnail: "thumb3.webp", video: "vid3.mp4", type: "mp4" },
+  { title: "خلف كل فيديو قصير", description: "لقطات خارجية وكواليس التصوير في حكاية واحدة.", category: "Cinematic Editing", thumbnail: "thumb4.webp", video: "vid4.mp4", type: "mp4" },
+  { title: "حكاية طلاب", description: "فيديو دعائي تعليمي بانتقالات سريعة وعناوين عربية بارزة.", category: "Social Media Content", thumbnail: "thumb5.webp", video: "vid5.mp4", type: "mp4" },
+  { title: "شخصية البروكلي", description: "شخصية كرتونية ثلاثية الأبعاد تتحدث، مصنوعة بالذكاء الاصطناعي.", category: "AI Generated Videos", thumbnail: "thumb6.webp", video: "vid6.mp4", type: "mp4" },
+  { title: "شخصية الطماطم", description: "شخصية معبّرة داخل مطبخ، مصنوعة بالذكاء الاصطناعي.", category: "AI Generated Videos", thumbnail: "thumb7.webp", video: "vid7.mp4", type: "mp4" }
 ];
 
 const SERVICES = [ // [title, description, SVG icon path]
